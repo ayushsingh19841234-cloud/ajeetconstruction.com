@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mr Ajeet Singh - Contractor</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #eef2f3, #dfe9f3);
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+/* Navbar */
+nav {
+    background: #111;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    padding: 15px 20px;
+    display: inline-block;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background: #2c5364;
+}
+
+/* Hero */
+.hero {
+    background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero h2 {
+    background: rgba(0,0,0,0.6);
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    font-size: 28px;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+}
+
+/* Sections */
+section {
+    padding: 50px 20px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+h2 {
+    text-align: center;
+    color: #2c5364;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+/* Services */
+.products {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.product-card {
+    background: white;
+    width: 280px;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Gallery */
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.gallery img {
+    width: 250px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.gallery img:hover {
+    transform: scale(1.05);
+}
+
+/* Buttons */
+.btn {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #2c5364;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.btn:hover {
+    background: #203a43;
+}
+
+/* Footer */
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive */
+@media(max-width: 768px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <h1>Mr Ajeet Singh</h1>
+    <p>Professional Contractor & Builder</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#achievements">Achievements</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- Hero -->
+<div class="hero">
+    <h2>Building Your Dreams Into Reality</h2>
+</div>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+        <p>
+            Hello, my name is <strong>Mr Ajeet Singh</strong>, a professional contractor based in Lucknow with years of experience in construction and development work.
+        </p>
+        <p>
+            I specialize in building strong, modern, and long-lasting structures. My goal is to deliver high-quality work with complete customer satisfaction.
+        </p>
+        <p>
+            Every project I take is completed with dedication, honesty, and attention to detail. Whether it's a new house, renovation, or interior design, I ensure the best results.
+        </p>
+        <p><strong>💡 Thought:</strong> “Quality is never an accident; it is always the result of intelligent effort.”</p>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="products">
+
+        <div class="product-card">
+            <h3>House Construction</h3>
+            <p>Modern and durable house construction.</p>
+            <p><strong>₹50000/sqft</strong></p>
+            <a href="#contact" class="btn">Contact</a>
+        </div>
+
+        <div class="product-card">
+            <h3>Interior Design</h3>
+            <p>Stylish interior for homes and offices.</p>
+            <p><strong>₹25000/sqft</strong></p>
+            <a href="#contact" class="btn">Contact</a>
+        </div>
+
+        <div class="product-card">
+            <h3>Renovation</h3>
+            <p>Make your old home like new.</p>
+            <p><strong>₹20000/sqft</strong></p>
+            <a href="#contact" class="btn">Contact</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- Achievements -->
+<section id="achievements">
+    <h2>Our Achievements</h2>
+    <div class="card">
+        <ul>
+            <li>🏆 50+ Projects Completed</li>
+            <li>😊 100+ Happy Clients</li>
+            <li>🏢 Commercial & Residential Work</li>
+            <li>⏱️ On-Time Delivery</li>
+        </ul>
+    </div>
+</section>
+
+<!-- Gallery -->
+<section id="gallery">
+    <h2>Our Work Gallery</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e">
+        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c">
+        <img src="https://images.unsplash.com/photo-1581090700227-1e8c9c1f1c72">
+    </div>
+</section>
+
+<!-- Video -->
+<section>
+    <h2>Project Video</h2>
+    <div class="card">
+        <iframe width="100%" height="400"
+            src="https://www.youtube.com/embed/2Vv-BfVoq4g"
+            frameborder="0" allowfullscreen>
+        </iframe>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact & Location</h2>
+    <div class="card">
+        <p><strong>📞 Phone:</strong> 99840000999,7084000999.</p>
+        <p><strong>📧 Email:</strong> ajeetsingh1984gc@gmail.com.</p>
+        <p><strong>🅾 Instagram:</strong> ajeet.singh1984</p>
+
+        <a href="tel:9984000999" class="btn">Call Now</a>
+        <a href="https://wa.me/919984000999" class="btn">WhatsApp</a>
+
+        <iframe 
+            src="https://maps.google.com/maps?q=Lucknow&t=&z=13&ie=UTF8&iwloc=&output=embed"
+            width="100%" height="300" style="border:0; margin-top:20px;">
+        </iframe>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 Mr Ajeet Singh | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
